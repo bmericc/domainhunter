@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.8] - 2026-12-01
+
+### Değişti
+- `bahricanli/domainhunter` kütüphanesi 1.0.4'e yükseltildi. Bu sürümde
+  kütüphane API değişikliği yok; bakım ve CI güvenlik güncellemeleri var.
+
 ## [2.0.7] - 2026-12-01
 
 ### Güvenlik
