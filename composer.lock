@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "bahricanli/domainhunter",
-            "version": "1.0.3",
+            "version": "1.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bahricanli/laravel-domainhunter.git",
-                "reference": "5fe176236b25b1e93110e0600d3820c2df337489"
+                "reference": "0d2999127166d26c4aab5ddae5bc9646340ff917"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bahricanli/laravel-domainhunter/zipball/5fe176236b25b1e93110e0600d3820c2df337489",
-                "reference": "5fe176236b25b1e93110e0600d3820c2df337489",
+                "url": "https://api.github.com/repos/bahricanli/laravel-domainhunter/zipball/0d2999127166d26c4aab5ddae5bc9646340ff917",
+                "reference": "0d2999127166d26c4aab5ddae5bc9646340ff917",
                 "shasum": ""
             },
             "require": {
@@ -41,9 +41,9 @@
             "homepage": "https://github.com/bahricanli/laravel-domainhunter",
             "support": {
                 "issues": "https://github.com/bahricanli/laravel-domainhunter/issues",
-                "source": "https://github.com/bahricanli/laravel-domainhunter/tree/v1.0.3"
+                "source": "https://github.com/bahricanli/laravel-domainhunter/tree/v1.0.4"
             },
-            "time": "2026-07-19T13:35:02+00:00"
+            "time": "2026-12-01T12:58:10+00:00"
         },
         {
             "name": "doctrine/lexer",
