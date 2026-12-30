@@ -119,6 +119,9 @@ dh domain:refresh example.com       # tek domain
 # Domain sil
 dh domain:delete example.com
 dh domain:delete example.com --force
+
+# Self-update (PHAR)
+dh self-update                     # son sürüme güncelle
 ```
 
 ## Cron ile Otomatik Takip

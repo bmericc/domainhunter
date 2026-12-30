@@ -119,6 +119,9 @@ dh domain:refresh example.com       # один домен
 # Удалить домен
 dh domain:delete example.com
 dh domain:delete example.com --force
+
+# Self-update (PHAR)
+dh self-update                     # обновить до последней версии
 ```
 
 ## Автоматический мониторинг через Cron

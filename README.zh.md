@@ -119,6 +119,9 @@ dh domain:refresh example.com       # 单个域名
 # 删除域名
 dh domain:delete example.com
 dh domain:delete example.com --force
+
+# Self-update (PHAR)
+dh self-update                     # 更新到最新版本
 ```
 
 ## 通过 Cron 自动监控
