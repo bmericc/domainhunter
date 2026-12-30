@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.9] - 2026-12-30
+
+2.0.8 yayımlanmadığı için oradaki değişiklikler de ilk kez bu sürümle çıkıyor.
+
+### Değişti
+- Bağımlılıklar güncellendi (`dh.phar`'a girer): `bahricanli/domainhunter`
+  1.0.4, `slim/slim` 4.16.3, `slim/psr7` 1.9.0, `php-di/php-di` 7.1.2,
+  `nikic/fast-route` 1.4.0 ve `laravel/serializable-closure` 2.2.0.
+
+### Bakım
+- GitHub Actions iş akışlarındaki action'lar güncellendi.
+
 ## [2.0.8] - 2026-12-01
 
 ### Değişti
