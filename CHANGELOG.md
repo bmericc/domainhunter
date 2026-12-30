@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.10] - 2026-12-30
+
+### Eklendi
+- `dh self-update`: GitHub'daki son sürüm mevcut sürümden yeniyse `dh.phar`
+  indirilir, SHA-256 özeti doğrulanır ve yerine konur. `--check` yalnız denetler.
+
+### Düzeltildi
+- `dh.phar` içinde Public Suffix List eksikti; `domain:add` "Could not read
+  public suffix list" hatasıyla duruyordu.
+
 ## [2.0.9] - 2026-12-30
 
 2.0.8 yayımlanmadığı için oradaki değişiklikler de ilk kez bu sürümle çıkıyor.

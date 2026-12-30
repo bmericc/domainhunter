@@ -119,6 +119,9 @@ dh domain:refresh example.com       # 単一ドメイン
 # ドメインを削除
 dh domain:delete example.com
 dh domain:delete example.com --force
+
+# Self-update (PHAR)
+dh self-update                     # 最新バージョンに更新
 ```
 
 ## Cron による自動監視
