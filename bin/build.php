@@ -68,7 +68,7 @@ $addDir = static function (Phar $p, string $srcDir, string $pharBase, string $re
 foreach ([
     ['src',    'src',    '/\.php$/'],
     ['config', 'config', '/\.php$/'],
-    ['vendor', 'vendor', '/\.(php|json)$/'],
+    ['vendor', 'vendor', '/\.(php|json|dat)$/'],
 ] as [$dir, $base, $regex]) {
     $n = $addDir($phar, $root . '/' . $dir, $base, $regex);
     echo "   + $dir/ ($n dosya)\n";
@@ -78,6 +78,13 @@ foreach (['bin/bootstrap.php', 'bin/dh'] as $file) {
     $phar->addFile($root . '/' . $file, $file);
 }
 echo "   + bin/bootstrap.php, bin/dh\n";
+
+// domain:add bu listeyi çalışma anında okur; PHAR'da yoksa derleme başarısız olsun
+$psl = 'vendor/bahricanli/domainhunter/resources/public_suffix_list.dat';
+if (!isset($phar[$psl])) {
+    fwrite(STDERR, "Hata: PHAR'a eklenmedi: $psl\n");
+    exit(1);
+}
 
 // ── CLI stub ─────────────────────────────────────────────────────────────────
 

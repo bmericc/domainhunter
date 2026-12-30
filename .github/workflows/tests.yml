@@ -30,3 +30,6 @@ jobs:
 
       - name: Run tests
         run: vendor/bin/phpunit
+
+      - name: Build PHAR
+        run: php -d phar.readonly=0 bin/build.php
